@@ -1,3 +1,7 @@
 ---
-title: Welcome to my blog!
+title: My first git page!
 ---
+## What to do:
+- [ ]
+- [ ]
+- [ ]
